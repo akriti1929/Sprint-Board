@@ -1,0 +1,402 @@
+[
+  {
+    "id": "TASK-001",
+    "title": "Temporary Dev Task 1",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": -5,
+    "status": "Planning",
+    "dueDate": "2024-01-10",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-002",
+    "title": "Temporary Dev Task 2",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 1,
+    "status": "In Progress",
+    "dueDate": "11/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-003",
+    "title": "Temporary Dev Task 3",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": 3,
+    "status": "Review",
+    "dueDate": "January 12, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-004",
+    "title": "Temporary Dev Task 4",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 8,
+    "status": "Done",
+    "dueDate": "2024-01-13",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-005",
+    "title": "Temporary Dev Task 5",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": 5,
+    "status": "Backlog",
+    "dueDate": "14/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-006",
+    "title": "Temporary Dev Task 6",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": 2,
+    "status": "In Progress",
+    "dueDate": "January 15, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-007",
+    "title": "Temporary Dev Task 7",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": "abc",
+    "status": "Review",
+    "dueDate": "2024-01-16",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-008",
+    "title": "Temporary Dev Task 8",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 8,
+    "status": "Completed",
+    "dueDate": "17/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-009",
+    "title": "Temporary Dev Task 9",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": 5,
+    "status": "Backlog",
+    "dueDate": "January 18, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-010",
+    "title": "Temporary Dev Task 10",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 2,
+    "status": "In Progress",
+    "dueDate": "2024-01-19",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-011",
+    "title": "Temporary Dev Task 11",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": 2,
+    "status": "Review",
+    "dueDate": "20/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-012",
+    "title": "Temporary Dev Task 12",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 8,
+    "status": "Done",
+    "dueDate": "January 21, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-013",
+    "title": "Temporary Dev Task 13",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": "abc",
+    "status": "Backlog",
+    "dueDate": "2024-01-22",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-014",
+    "title": "Temporary Dev Task 14",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 6,
+    "status": "In Progress",
+    "dueDate": "23/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-015",
+    "title": "Temporary Dev Task 15",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": 4,
+    "status": "null",
+    "dueDate": "January 24, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-016",
+    "title": "Temporary Dev Task 16",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": 2,
+    "status": "Done",
+    "dueDate": "2024-01-25",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-017",
+    "title": "Temporary Dev Task 17",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": 7,
+    "status": "Backlog",
+    "dueDate": "26/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-018",
+    "title": "Temporary Dev Task 18",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 5,
+    "status": "In Progress",
+    "dueDate": "January 27, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-019",
+    "title": "Temporary Dev Task 19",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": "abc",
+    "status": "Review",
+    "dueDate": "2024-01-28",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-020",
+    "title": "Temporary Dev Task 20",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 2,
+    "status": "Done",
+    "dueDate": "29/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-021",
+    "title": "Temporary Dev Task 21",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": 2,
+    "status": "Backlog",
+    "dueDate": "January 30, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-022",
+    "title": "Temporary Dev Task 22",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 3,
+    "status": "garbage",
+    "dueDate": "2024-01-31",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-023",
+    "title": "Temporary Dev Task 23",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": 6,
+    "status": "Review",
+    "dueDate": "01/02/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-024",
+    "title": "Temporary Dev Task 24",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 7,
+    "status": "Done",
+    "dueDate": "February 2, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-025",
+    "title": "Temporary Dev Task 25",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": -5,
+    "status": "Backlog",
+    "dueDate": "2024-02-03",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-026",
+    "title": "Temporary Dev Task 26",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": 6,
+    "status": "In Progress",
+    "dueDate": "04/02/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-027",
+    "title": "Temporary Dev Task 27",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": 5,
+    "status": "Review",
+    "dueDate": "February 5, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-028",
+    "title": "Temporary Dev Task 28",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 2,
+    "status": "Done",
+    "dueDate": "2024-02-06",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-029",
+    "title": "Temporary Dev Task 29",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": 5,
+    "status": "in progress",
+    "dueDate": "07/02/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-030",
+    "title": "Temporary Dev Task 30",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 8,
+    "status": "In Progress",
+    "dueDate": "February 8, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-031",
+    "title": "Temporary Dev Task 31",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": null,
+    "estimateHours": "abc",
+    "status": "Review",
+    "dueDate": "2024-02-09",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-032",
+    "title": "Temporary Dev Task 32",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Diana",
+    "estimateHours": 3,
+    "status": "Done",
+    "dueDate": "10/02/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-033",
+    "title": "Temporary Dev Task 33",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Alice",
+    "estimateHours": 5,
+    "status": "Backlog",
+    "dueDate": "February 11, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-034",
+    "title": "Temporary Dev Task 34",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Bob",
+    "estimateHours": 6,
+    "status": "In Progress",
+    "dueDate": "2024-02-12",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-035",
+    "title": "Temporary Dev Task 35",
+    "description": "This is a temporary development task generated to test cleaning rules.",
+    "assignee": "Charlie",
+    "estimateHours": 4,
+    "status": "Review",
+    "dueDate": "13/02/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-001",
+    "title": "Temporary Dev Task 1 (Duplicate/Updated)",
+    "description": "This duplicate should override the previous one.",
+    "assignee": "Alice",
+    "estimateHours": 4,
+    "status": "Backlog",
+    "dueDate": "2024-12-31",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-002",
+    "title": "Temporary Dev Task 2 (Duplicate/Updated)",
+    "description": "This duplicate should override the previous one.",
+    "assignee": "Bob",
+    "estimateHours": 4,
+    "status": "Backlog",
+    "dueDate": "2024-12-31",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-003",
+    "title": "Temporary Dev Task 3 (Duplicate/Updated)",
+    "description": "This duplicate should override the previous one.",
+    "assignee": "Charlie",
+    "estimateHours": 4,
+    "status": "Backlog",
+    "dueDate": "2024-12-31",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-004",
+    "title": "Temporary Dev Task 4 (Duplicate/Updated)",
+    "description": "This duplicate should override the previous one.",
+    "assignee": "Diana",
+    "estimateHours": 4,
+    "status": "Backlog",
+    "dueDate": "2024-12-31",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-005",
+    "title": "Temporary Dev Task 5 (Duplicate/Updated)",
+    "description": "This duplicate should override the previous one.",
+    "assignee": "Alice",
+    "estimateHours": 4,
+    "status": "Backlog",
+    "dueDate": "2024-12-31",
+    "completedDate": null
+  }
+]

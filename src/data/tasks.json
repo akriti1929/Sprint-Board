@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TASK-01",
+    "title": "Setup repository",
+    "description": "Initialize the Git repo and scaffolding.",
+    "assignee": "Alice",
+    "estimateHours": 2,
+    "status": "Done",
+    "dueDate": "2024-01-10",
+    "completedDate": "10/01/2024"
+  },
+  {
+    "id": "TASK-02",
+    "title": "Design Database Schema",
+    "description": "Create the ERD for the project.",
+    "assignee": "",
+    "estimateHours": -5,
+    "status": "Planning",
+    "dueDate": "15/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-03",
+    "title": "Implement Login",
+    "description": "JWT based authentication.",
+    "assignee": "N/A",
+    "estimateHours": "abc",
+    "status": "In Progress",
+    "dueDate": "January 20, 2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-02",
+    "title": "Design Database Schema (Updated)",
+    "description": "Create the ERD for the project with changes.",
+    "assignee": "Bob",
+    "estimateHours": "4",
+    "status": "Backlog",
+    "dueDate": "15/01/2024",
+    "completedDate": null
+  },
+  {
+    "id": "TASK-04",
+    "title": "Write API documentation",
+    "description": "Use Swagger to document the API endpoints.",
+    "assignee": "n/a",
+    "estimateHours": "",
+    "status": "Completed",
+    "dueDate": "2024-02-01",
+    "completedDate": "2024-02-05"
+  },
+  {
+    "id": "TASK-05",
+    "title": "Fix CSS Bugs",
+    "description": "Resolve layout issues on mobile view.",
+    "assignee": "Charlie",
+    "estimateHours": 3,
+    "status": "Review",
+    "dueDate": "March 10, 2024",
+    "completedDate": null
+  }
+]
